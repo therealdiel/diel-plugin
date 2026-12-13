@@ -1,7 +1,7 @@
 {
-  "name": "diel",
-  "displayName": "DIEL",
-  "version": "0.1.0",
+  "name": "daniel-diel",
+  "displayName": "Daniel Diel",
+  "version": "0.1.1",
   "description": "Consulting toolkit by Daniel Diel: company radar briefings from public news and RSS feeds, AI video scripts with shot lists, and automation opportunity checks for business processes.",
   "author": {
     "name": "Daniel Diel",

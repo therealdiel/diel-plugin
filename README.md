@@ -1,6 +1,6 @@
-# DIEL — consulting toolkit for Claude
+# Daniel Diel — consulting toolkit for Claude
 
-DIEL is a small plugin by Daniel Diel (DIEL Digital) that adds three consulting skills to Claude. It helps freelancers, agencies and small businesses research companies, plan short AI videos, and find realistic automation opportunities. All skills answer in German or English, depending on the language you write in.
+This is a small plugin by Daniel Diel (DIEL Digital) that adds three consulting skills to Claude. It helps freelancers, agencies and small businesses research companies, plan short AI videos, and find realistic automation opportunities. All skills answer in German or English, depending on the language you write in.
 
 ## Skills
 
@@ -20,13 +20,13 @@ DIEL is a small plugin by Daniel Diel (DIEL Digital) that adds three consulting 
 
 ## Installation
 
-Install DIEL from the Claude plugin directory, or locally in Claude Code:
+Install this plugin from the Claude plugin directory, or locally in Claude Code:
 
 ```
 /plugin install <path-to-this-folder>
 ```
 
-The skills load automatically when your request matches them. You can also call them directly, for example `/diel:company-radar`.
+The skills load automatically when your request matches them. You can also call them directly, for example `/daniel-diel:company-radar`.
 
 ## Data and privacy
 
